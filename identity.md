@@ -6,10 +6,6 @@
 
 **Place:** Everyday environments such as city streets, buildings, rooms, open spaces and anywhere light meets an object.
 
-**The condition it responds to:**
-
-The world is constantly changing, but we often think of objects as having fixed shapes and identities. A shadow challenges this idea. The same object can create completely different shadows depending on the direction of light, the time of day and the surface beneath it.
-
 ## B · The Central Identity
 
 Shade does not have a body of its own. It borrows its form from something else, yet it is never an exact copy.
@@ -67,10 +63,6 @@ It follows an object but never completely belongs to it. It is visible but has n
 **Identity:** A seed that carries the possibility of life and growth.
 
 **Time:** Future
-
-**The condition it responds to:**
-
-In a world where natural environments have disappeared, even the smallest possibility of life becomes valuable. A seed represents the ability to begin again, even when the conditions seem impossible.
 
 ## B · The Central Identity
 
