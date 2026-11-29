@@ -38,7 +38,7 @@ A shadow that is present during everyday activities but is rarely acknowledged. 
 - Being present but unnoticed.
 - Quietly recording moments and changes.
 
-**How I would show this in generative art?**
+**How I would show this in generative art:**
 
 Example: an artwork where silhouettes of people move around a digital space. Their shadows follow them, overlap, and change shape. The people might disappear, but their shadows could remain briefly before fading away.
 
