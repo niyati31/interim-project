@@ -20,10 +20,6 @@ Here, I'm exploring:
 
 **Example of the idea:** One shadow changes from a long, thin shape into a wide, distorted shape as the light moves around it.
 
-**Why it might not work:**
-
-It could become a generic exploration of abstract shapes without retaining the physical characteristics of a shadow.
-
 ### 2. The Silent Follower
 
 **What it could showcase:**
@@ -42,9 +38,6 @@ A shadow that is present during everyday activities but is rarely acknowledged. 
 
 Example: an artwork where silhouettes of people move around a digital space. Their shadows follow them, overlap, and change shape. The people might disappear, but their shadows could remain briefly before fading away.
 
-**Why it might not work:**
-
-It could make Shade too passive and focus more on observation than its ability to transform.
 
 ### 3. The Sundial
 
@@ -54,9 +47,6 @@ A shadow as a measurement of time. Its length and direction change as the positi
 
 It explores the relationship between movement, time and the perception of change.
 
-**Why it might not work:**
-
-It could restrict the identity to measuring time and overlook the more abstract and unpredictable qualities of shadows.
 
 ### 4. The Unreliable Copy
 
@@ -72,9 +62,6 @@ Here I'm exploring:
 - Reality versus appearance.
 - How something can be interpreted differently.
 
-**Why it might not work:**
-
-It could focus too heavily on distortion and visual illusion.
 
 ## Selected Metaphor
 
@@ -96,9 +83,6 @@ A seed as the starting point of something much larger. Every tree, flower and pl
 
 It explores beginnings, opportunities and the idea that something significant can emerge from something small.
 
-**Why it might not work:**
-
-It could become too literal and focus only on the beginning of plant life rather than the larger idea of potential.
 
 ### 2. The Sleeping Seed
 
@@ -108,10 +92,6 @@ A seed as something that appears inactive but holds an enormous amount of potent
 
 It explores hidden abilities, dormant energy and the difference between appearance and possibility.
 
-**Why it might not work:**
-
-It could make the identity too focused on hidden power rather than the actual process of growth.
-
 ### 3. The Survivor
 
 **What it could showcase:**
@@ -120,11 +100,8 @@ A seed that survives difficult environmental conditions, remaining dormant until
 
 It explores resilience, adaptation and survival.
 
-**Why it might not work:**
 
-It could focus too heavily on survival and overlook the creative possibilities of growth and transformation.
-
-### 5. The Possibility
+### 4. The Possibility
 
 **What it could showcase:**
 
@@ -132,9 +109,6 @@ A seed as something that has multiple possible futures. Depending on its surroun
 
 It explores uncertainty, potential, choices and the influence of external conditions.
 
-**Why it might not work:**
-
-It could become too abstract if the connection to the actual characteristics of a seed is not maintained.
 
 ## Selected Conceptual Direction
 
