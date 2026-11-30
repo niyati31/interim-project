@@ -75,13 +75,13 @@ A shadow is never entirely fixed. Its shape depends on external conditions, and 
 
 # Metaphor Log: ORIGIN
 
-### 1. The Beginning
+### 1. The Possibility
 
 **What it could showcase:**
 
-A seed as the starting point of something much larger. Every tree, flower and plant begins with a small form that holds the possibility of future growth.
+A seed as something that has multiple possible futures. Depending on its surroundings, it could develop differently or never grow at all.
 
-It explores beginnings, opportunities and the idea that something significant can emerge from something small.
+It explores uncertainty, potential, choices and the influence of external conditions.
 
 
 ### 2. The Sleeping Seed
@@ -100,14 +100,14 @@ A seed that survives difficult environmental conditions, remaining dormant until
 
 It explores resilience, adaptation and survival.
 
-
-### 4. The Possibility
+### 4. The Beginning
 
 **What it could showcase:**
 
-A seed as something that has multiple possible futures. Depending on its surroundings, it could develop differently or never grow at all.
+A seed as the starting point of something much larger. Every tree, flower and plant begins with a small form that holds the possibility of future growth.
 
-It explores uncertainty, potential, choices and the influence of external conditions.
+It explores beginnings, opportunities and the idea that something significant can emerge from something small.
+
 
 
 ## Selected Conceptual Direction
