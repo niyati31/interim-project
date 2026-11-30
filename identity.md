@@ -44,13 +44,6 @@ It can overlap with other shadows, merge with them or become difficult to distin
 4. Its appearance must change when its surroundings change.
 5. It must never have one fixed or permanent form.
 
-## F · The Contradiction
-
-Shade depends on something else to exist, but it develops an appearance of its own.
-
-It follows an object but never completely belongs to it. It is visible but has no physical substance.
-
-**It has no fixed form, but it always leaves an impression.**
 
 ---
 
@@ -116,11 +109,3 @@ Origin reveals that something does not need to be large or fully developed to be
 1. Its growth must respond to environmental conditions.
 2. Its development must happen in stages.
 3. Its form must branch and expand as it grows.
-
-## F · The Contradiction
-
-Origin carries the possibility of life but cannot guarantee its own survival.
-
-It has the potential to become something enormous, yet it begins as something almost invisible.
-
-**It is not what it has become. It is everything it could become.**
