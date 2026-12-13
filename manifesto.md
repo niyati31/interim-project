@@ -50,4 +50,5 @@ I refuse to be treated as merely a copy of something else and to be defined by a
 
 I do not choose the light that shapes me, but I continue to exist through every transformation.
 
-Computationally Yours, Niyati Varshney
+Computationally Yours,
+Niyati Varshney
