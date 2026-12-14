@@ -1,8 +1,8 @@
-# [Shade]
+# Shade
 
 *[One sentence: who the identity is and the condition it answers to.]*
 
-Made by [Niyati Varshney] in Computationally Yours: Out of One's Place,
+Made by Niyati Varshney in Computationally Yours: Out of One's Place,
 Srishti Manipal Institute, Interim 2026.
 
 **The press:** https://[username].github.io/[repository]/ — set the dials, choose a seed, download.
